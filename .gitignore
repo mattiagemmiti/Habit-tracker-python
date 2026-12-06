@@ -1,0 +1,16 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Test cache
+.pytest_cache/
+
+# Local databases
+*.db
+
+# VS Code and IDE settings
+.vscode/
+.idea/
