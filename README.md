@@ -41,6 +41,34 @@ A virtual environment is optional because the application uses only Python's sta
 
 The database is created automatically when the application is first used. Its parent directory must exist and be writable.
 
+### Opening the Project in a Terminal
+
+**Windows:**
+
+1. Download the repository using **Code → Download ZIP** on GitHub.
+2. Extract the downloaded ZIP file.
+3. Open the extracted project folder containing `README.md` and the `habit_tracker` directory.
+4. Click the address bar in Windows File Explorer.
+5. Type `cmd` and press Enter to open Command Prompt in the project directory.
+6. Verify that Python is installed:
+
+   ```bash
+   python --version
+   ```
+
+7. Run the application:
+
+   ```bash
+   python -m habit_tracker --help
+   ```
+
+**macOS/Linux:**
+
+Extract the downloaded ZIP file, open a terminal, and navigate to the project directory using `cd`. Use `python3` instead of `python` if necessary.
+
+No IDE, Git installation, or virtual environment is required to run the application.
+
+
 ## 2. Demo Data
 
 The application provides a demonstration dataset containing five predefined habits and four weeks of tracking history.
